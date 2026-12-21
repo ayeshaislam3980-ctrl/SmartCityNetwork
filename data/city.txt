@@ -1,0 +1,42 @@
+
+15 25
+Central_Hospital H
+North_Sector N
+South_Sector N
+East_Sector N
+West_Sector N
+City_University N
+Main_Market N
+Central_Clinic H
+Airport N
+Police_Station N
+Fire_Station N
+Tech_Park N
+Shopping_Mall N
+Bus_Terminal N
+Sports_Complex N
+Central_Hospital North_Sector 2.1
+North_Sector South_Sector 2.8
+South_Sector Main_Market 1.5
+Central_Hospital City_University 4.0
+City_University Main_Market 2.2
+City_University Central_Clinic 1.2
+Central_Clinic Main_Market 3.0
+North_Sector City_University 3.6
+West_Sector East_Sector 2.5
+East_Sector Airport 4.2
+West_Sector Police_Station 1.8
+Police_Station Fire_Station 2.0
+Fire_Station Tech_Park 3.1
+Tech_Park Shopping_Mall 2.4
+Shopping_Mall Bus_Terminal 1.9
+Bus_Terminal Sports_Complex 2.7
+Sports_Complex South_Sector 3.3
+North_Sector West_Sector 2.6
+East_Sector Main_Market 2.0
+Airport Tech_Park 5.0
+Central_Clinic Police_Station 3.4
+City_University Tech_Park 4.5
+Shopping_Mall East_Sector 2.3
+Bus_Terminal West_Sector 4.1
+Central_Clinic East_Sector 3.8
